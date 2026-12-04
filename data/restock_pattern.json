@@ -48,10 +48,10 @@
     "product_id": "cardmania_1000000838",
     "site_name": "카드마니아",
     "name": "포켓몬카드 MEGA확장팩 어비스아이 - 메가확장팩 어비스아이",
-    "restock_count": 2,
-    "avg_interval_days": 2.1,
-    "last_restock_at": "2026-09-10T06:38:24.374061+00:00",
-    "next_expected_at": "2026-09-12T09:02:24.374061+00:00"
+    "restock_count": 3,
+    "avg_interval_days": 43.51,
+    "last_restock_at": "2026-12-04T04:34:40.663311+00:00",
+    "next_expected_at": "2027-01-16T16:49:04.663311+00:00"
   },
   {
     "product_id": "cardmania_1000000746",
@@ -69,6 +69,15 @@
     "restock_count": 1,
     "avg_interval_days": null,
     "last_restock_at": "2026-12-01T06:39:05.673892+00:00",
+    "next_expected_at": null
+  },
+  {
+    "product_id": "cardmania_1000000729",
+    "site_name": "카드마니아",
+    "name": "포켓몬카드 스칼렛&바이올렛 확장팩 로켓단의영광 - 로켓단의 영광",
+    "restock_count": 1,
+    "avg_interval_days": null,
+    "last_restock_at": "2026-12-04T04:34:40.663311+00:00",
     "next_expected_at": null
   }
 ]

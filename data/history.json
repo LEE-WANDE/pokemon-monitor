@@ -286,5 +286,21 @@
     "from_status": "판매중",
     "to_status": "품절",
     "changed_at": "2026-12-02T03:38:25.213558+00:00"
+  },
+  {
+    "product_id": "cardmania_1000000838",
+    "site_name": "카드마니아",
+    "name": "포켓몬카드 MEGA확장팩 어비스아이 - 메가확장팩 어비스아이",
+    "from_status": "품절",
+    "to_status": "판매중",
+    "changed_at": "2026-12-04T04:34:40.663311+00:00"
+  },
+  {
+    "product_id": "cardmania_1000000729",
+    "site_name": "카드마니아",
+    "name": "포켓몬카드 스칼렛&바이올렛 확장팩 로켓단의영광 - 로켓단의 영광",
+    "from_status": "품절",
+    "to_status": "판매중",
+    "changed_at": "2026-12-04T04:34:40.663311+00:00"
   }
 ]

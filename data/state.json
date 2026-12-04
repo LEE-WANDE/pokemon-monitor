@@ -827,16 +827,16 @@
     "url": "https://www.cardmania2021.com/goods/goods_view.php?goodsNo=1000000719"
   },
   "cardmania_1000000729": {
-    "event_at": null,
+    "event_at": "2026-12-04T04:34:40.663311+00:00",
     "first_seen": "2026-07-24T17:20:23.605459+00:00",
     "image_url": "https://godomall.speedycdn.net/be0fe07e6dbae25ba440ceffa8f31a74/goods/1000000729/image/main/1000000729_main_087.jpg",
-    "last_event": null,
+    "last_event": "restocked",
     "name": "포켓몬카드 스칼렛&바이올렛 확장팩 로켓단의영광 - 로켓단의 영광",
     "price": "30,000원",
     "price_int": 30000,
     "product_id": "cardmania_1000000729",
     "site_name": "카드마니아",
-    "status": "품절",
+    "status": "판매중",
     "url": "https://www.cardmania2021.com/goods/goods_view.php?goodsNo=1000000729"
   },
   "cardmania_1000000745": {
@@ -941,7 +941,7 @@
     "url": "https://www.cardmania2021.com/goods/goods_view.php?goodsNo=1000000827"
   },
   "cardmania_1000000838": {
-    "event_at": "2026-09-10T06:38:24.374061+00:00",
+    "event_at": "2026-12-04T04:34:40.663311+00:00",
     "first_seen": "2026-07-24T17:20:23.605459+00:00",
     "image_url": "https://godomall.speedycdn.net/be0fe07e6dbae25ba440ceffa8f31a74/goods/1000000838/image/add2/1000000838_add2_085.jpg",
     "last_event": "restocked",
@@ -950,7 +950,7 @@
     "price_int": 45000,
     "product_id": "cardmania_1000000838",
     "site_name": "카드마니아",
-    "status": "품절",
+    "status": "판매중",
     "url": "https://www.cardmania2021.com/goods/goods_view.php?goodsNo=1000000838"
   },
   "cardmania_1000000862": {
@@ -995,7 +995,7 @@
   "gmarket_4788006977": {
     "event_at": null,
     "first_seen": "2026-07-24T17:20:23.605459+00:00",
-    "image_url": "https://gdimg.gmarket.co.kr/4788006977/still/280?ver=1788743957",
+    "image_url": "https://gdimg.gmarket.co.kr/4788006977/still/280?ver=1796282133",
     "last_event": null,
     "name": "포켓몬 카드 게임 MEGA 확장팩 어비스아이",
     "price": "45,000원",
