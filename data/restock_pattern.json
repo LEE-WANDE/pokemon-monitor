@@ -88,5 +88,14 @@
     "avg_interval_days": null,
     "last_restock_at": "2026-12-07T09:57:15.597234+00:00",
     "next_expected_at": null
+  },
+  {
+    "product_id": "cardmania_1000000745",
+    "site_name": "카드마니아",
+    "name": "포켓몬카드 스칼렛&바이올렛 확장팩 블랙볼트",
+    "restock_count": 1,
+    "avg_interval_days": null,
+    "last_restock_at": "2026-12-11T03:50:44.814295+00:00",
+    "next_expected_at": null
   }
 ]
