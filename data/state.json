@@ -814,7 +814,7 @@
     "url": "https://www.cardmania2021.com/goods/goods_view.php?goodsNo=1000000705"
   },
   "cardmania_1000000719": {
-    "event_at": "2026-12-07T09:57:15.597234+00:00",
+    "event_at": "2026-12-16T00:10:58.119171+00:00",
     "first_seen": "2026-07-24T17:20:23.605459+00:00",
     "image_url": "https://godomall.speedycdn.net/be0fe07e6dbae25ba440ceffa8f31a74/goods/1000000719/image/main/1000000719_main_031.jpg",
     "last_event": "restocked",
@@ -823,7 +823,7 @@
     "price_int": 30000,
     "product_id": "cardmania_1000000719",
     "site_name": "카드마니아",
-    "status": "품절",
+    "status": "판매중",
     "url": "https://www.cardmania2021.com/goods/goods_view.php?goodsNo=1000000719"
   },
   "cardmania_1000000729": {
@@ -849,7 +849,7 @@
     "price_int": 40000,
     "product_id": "cardmania_1000000745",
     "site_name": "카드마니아",
-    "status": "판매중",
+    "status": "품절",
     "url": "https://www.cardmania2021.com/goods/goods_view.php?goodsNo=1000000745"
   },
   "cardmania_1000000746": {

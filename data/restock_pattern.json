@@ -84,10 +84,10 @@
     "product_id": "cardmania_1000000719",
     "site_name": "카드마니아",
     "name": "포켓몬카드 스칼렛&바이올렛 강화확장팩 열풍의아레나 - 열풍의 아레나(프로모팩 없습니다)",
-    "restock_count": 1,
-    "avg_interval_days": null,
-    "last_restock_at": "2026-12-07T09:57:15.597234+00:00",
-    "next_expected_at": null
+    "restock_count": 2,
+    "avg_interval_days": 8.59,
+    "last_restock_at": "2026-12-16T00:10:58.119171+00:00",
+    "next_expected_at": "2026-12-24T14:20:34.119171+00:00"
   },
   {
     "product_id": "cardmania_1000000745",
