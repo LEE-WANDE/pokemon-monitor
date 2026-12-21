@@ -374,5 +374,13 @@
     "from_status": "판매중",
     "to_status": "품절",
     "changed_at": "2026-12-17T01:45:08.770405+00:00"
+  },
+  {
+    "product_id": "cardmania_1000000838",
+    "site_name": "카드마니아",
+    "name": "포켓몬카드 MEGA확장팩 어비스아이 - 메가확장팩 어비스아이",
+    "from_status": "판매중",
+    "to_status": "품절",
+    "changed_at": "2026-12-21T07:04:13.712402+00:00"
   }
 ]
