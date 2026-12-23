@@ -624,6 +624,19 @@
     "status": "품절",
     "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=136570884"
   },
+  "139149397": {
+    "event_at": "2026-12-23T13:31:03.279490+00:00",
+    "first_seen": "2026-12-23T13:31:03.279490+00:00",
+    "image_url": "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20261223/112044.196417104/M7_inner_3D.png",
+    "last_event": "new",
+    "name": "포켓몬 카드 게임 MEGA 확장팩 「파동시커」",
+    "price": "45,000원",
+    "price_int": 45000,
+    "product_id": "139149397",
+    "site_name": "포켓몬스토어",
+    "status": "판매중",
+    "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=139149397"
+  },
   "cardmania_1000000490": {
     "image_url": "https://godomall.speedycdn.net/be0fe07e6dbae25ba440ceffa8f31a74/goods/1000000490/image/main/1000000490_main_042.jpg",
     "name": "포켓몬카드 소드&실드 하이클래스팩 VSTAR유니버스 - 유니버스 재출시",
@@ -930,7 +943,7 @@
   "cardmania_1000000827": {
     "event_at": null,
     "first_seen": "2026-07-24T17:20:23.605459+00:00",
-    "image_url": "https://godomall.speedycdn.net/be0fe07e6dbae25ba440ceffa8f31a74/goods/1000000827/image/add2/1000000827_add2_018.jpg",
+    "image_url": "https://godomall.speedycdn.net/be0fe07e6dbae25ba440ceffa8f31a74/goods/1000000827/image/main/1000000827_main_034.jpg",
     "last_event": null,
     "name": "포켓몬카드 MEGA확장팩 닌자스피너 - 메가확장팩 닌자 스피너",
     "price": "30,000원",
@@ -978,6 +991,19 @@
     "site_name": "카드마니아",
     "status": "품절",
     "url": "https://www.cardmania2021.com/goods/goods_view.php?goodsNo=1000000876"
+  },
+  "cardmania_1000000906": {
+    "event_at": "2026-12-23T13:31:03.279490+00:00",
+    "first_seen": "2026-12-23T13:31:03.279490+00:00",
+    "image_url": "https://godomall.speedycdn.net/be0fe07e6dbae25ba440ceffa8f31a74/goods/1000000906/image/add2/1000000906_add2_014.jpg",
+    "last_event": "new",
+    "name": "포켓몬카드 MEGA 확장팩 파동시커 한글판",
+    "price": "45,000원",
+    "price_int": 45000,
+    "product_id": "cardmania_1000000906",
+    "site_name": "카드마니아",
+    "status": "판매중",
+    "url": "https://www.cardmania2021.com/goods/goods_view.php?goodsNo=1000000906"
   },
   "gmarket_4697393264": {
     "event_at": "2026-08-18T08:48:47.842444+00:00",
