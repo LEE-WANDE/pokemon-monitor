@@ -1044,6 +1044,19 @@
     "status": "판매중",
     "url": "https://item.gmarket.co.kr/Item?goodsCode=4833806493"
   },
+  "gmarket_4947440482": {
+    "event_at": "2026-12-24T06:25:05.447130+00:00",
+    "first_seen": "2026-12-24T06:25:05.447130+00:00",
+    "image_url": "https://gdimg.gmarket.co.kr/4947440482/still/280?ver=1798079682",
+    "last_event": "new",
+    "name": "포켓몬 카드 게임 MEGA 확장팩 파동시커",
+    "price": "45,000원",
+    "price_int": 45000,
+    "product_id": "gmarket_4947440482",
+    "site_name": "G마켓",
+    "status": "판매중",
+    "url": "https://item.gmarket.co.kr/Item?goodsCode=4947440482"
+  },
   "naver_91186420542": {
     "event_at": null,
     "first_seen": "2026-07-24T17:20:23.605459+00:00",
