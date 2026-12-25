@@ -97,5 +97,14 @@
     "avg_interval_days": null,
     "last_restock_at": "2026-12-11T03:50:44.814295+00:00",
     "next_expected_at": null
+  },
+  {
+    "product_id": "139149397",
+    "site_name": "포켓몬스토어",
+    "name": "포켓몬 카드 게임 MEGA 확장팩 「파동시커」",
+    "restock_count": 1,
+    "avg_interval_days": null,
+    "last_restock_at": "2026-12-25T06:58:15.057444+00:00",
+    "next_expected_at": null
   }
 ]
